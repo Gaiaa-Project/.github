@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/<ORG>/.github/main/profile/Gaia_Project_banner.png"
+  <img src="https://raw.githubusercontent.com/Gaiaa-Project/.github/main/profile/Gaia_Project_banner.png"
        alt="Gaia Project banner"
        width="1000" />
 </p>
