@@ -1,11 +1,7 @@
 <!-- .github/profile/README.md -->
-<p align="center">
-  <!-- Optional banner -->
-  <!-- <img src="https://raw.githubusercontent.com/<ORG>/gaia-assets/main/branding/banner.png" alt="Gaia Project banner" /> -->
-</p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/<ORG>/.github/main/profile/Gaia_Project_banner.png"
+  <img src="https://raw.githubusercontent.com/Gaiaa-Project/.github/main/profile/Gaia_Project_banner.png"
        alt="Gaia Project banner"
        width="1000" />
 </p>
@@ -17,10 +13,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/<ORG>/gaia-index">Index</a> ·
-  <a href="<WEBSITE_URL>">Website</a> ·
-  <a href="<DOCS_URL>">Documentation</a> ·
-  <a href="<DISCORD_INVITE_URL>">Discord</a>
+  <a href="https://github.com/Gaiaa-Project/gaia-index">Gaia-Index</a> ·
+  <span title="Coming soon">Website (coming soon)</span> ·
+  <span title="Coming soon">Documentation (coming soon)</span> ·
+  <span title="Coming soon">Discord (coming soon)</span>
 </p>
 
 <p align="center">
@@ -62,16 +58,16 @@ Each experience is meant to be **coherent end-to-end** (core + modules + UI/HUD)
 
 ---
 
-## Start here: the Repository Index
+## Start here: Gaia-Index
 
 To keep the organization understandable at scale, Gaia provides a central directory:
 
-➡️ **Gaia Index:** https://github.com/<ORG>/gaia-index
+➡️ **Gaia-Index:** https://github.com/Gaiaa-Project/gaia-index
 
 The index is the entry point to:
 - discover repositories by experience/component
 - track maturity (alpha/beta/stable when applicable)
-- follow the roadmap and ongoing discussions
+- follow discussions and decision threads (when enabled)
 - navigate quickly to what matters
 
 ---
@@ -112,7 +108,7 @@ That “future” explicitly includes the reality that FiveM itself may evolve (
 - Preparing for next-generation platforms (major FiveM shifts or a future “6M”-like ecosystem) through progressive migration paths
 - Growing a contributor community with predictable collaboration practices
 
-Roadmap updates live in: https://github.com/<ORG>/gaia-index
+> Website, documentation, public roadmap, and community channels will be published once the ecosystem reaches a stable baseline.
 
 ---
 
@@ -132,16 +128,16 @@ Repository-level standards:
 - PR/Issue templates may be enabled to keep collaboration consistent
 
 If you’re unsure where to start: open an issue in the most relevant repository, or start from the index:
-➡️ https://github.com/<ORG>/gaia-index
+➡️ https://github.com/Gaiaa-Project/gaia-index
 
 ---
 
 ## Stay in touch
 
-- **Discord:** <DISCORD_INVITE_URL>  
-- **Docs:** <DOCS_URL>  
-- **Index / Roadmap:** https://github.com/<ORG>/gaia-index  
-- Follow progress by starring/watching the repositories you use.
+- **Gaia-Index:** https://github.com/Gaiaa-Project/gaia-index  
+- **Website:** coming soon  
+- **Docs:** coming soon  
+- **Discord:** coming soon  
 
 ---
 
